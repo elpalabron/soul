@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Avatar Life</title>
+  </head>
+  <body>
+    <div class="app">
+      <h1>Avatar Life</h1>
+
+      <!-- Avatar -->
+      <div class="avatar">
+        <div id="cara">🙂</div>
+        <p id="estado">Estado: Normal</p>
+      </div>
+
+      <!-- Barra de estado -->
+      <div class="stats">
+        <p>Salud</p>
+        <div class="barra">
+          <div id="barraSalud"></div>
+        </div>
+
+        <p>Energía</p>
+        <div class="barra">
+          <div id="barraEnergia"></div>
+        </div>
+
+        <p>Hidratación</p>
+        <div class="barra">
+          <div id="barraHidratacion"></div>
+        </div>
+      </div>
+
+      <!-- Registro -->
+      <div class="formulario">
+        <label>Horas dormidas</label>
+        <input
+          type="number"
+          id="horasSueno"
+          min="0"
+          max="12"
+          placeholder="Ej: 7"
+        />
+
+        <label>Vasos de agua</label>
+        <input
+          type="number"
+          id="vasosAgua"
+          min="0"
+          max="15"
+          placeholder="Ej: 5"
+        />
+
+        <label>Tipo de comida</label>
+        <select id="tipoComida">
+          <option value="saludable">Saludable</option>
+          <option value="normal">Normal</option>
+          <option value="mala">Mala</option>
+        </select>
+
+        <label>¿Hiciste ejercicio?</label>
+        <select id="ejercicio">
+          <option value="si">Sí</option>
+          <option value="no">No</option>
+        </select>
+
+        <button onclick="guardarDia()">Guardar mi día</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
